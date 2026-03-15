@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>D&D AI Prologue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-bg"></div>
+
+    <div class="game-container">
+        <div class="panel left-panel">
+            <h3>Character Stats</h3>
+            <p>Level: 1</p>
+            <p>HP: 15/15</p>
+            <p>Class: Fighter</p>
+        </div>
+
+        <div class="center-column">
+            <div class="panel center-top">
+                <div class="top-row">
+                    <div>Enemies/NPC Encounter</div>
+                    <div class="location-name-box">Location</div>
+                </div>
+                
+                <div class="background-location">Welcome to the City</div>
+
+                <div class="bottom-row">
+                    <div class="dice-section">
+                        <button class="hexagon">Dice Roll</button>
+                        <div class="rng-box" id="rng-result">-</div>
+                    </div>
+                    <div>
+                        <div style="text-align: right; font-size: 0.8em;">Player Party</div>
+                        <div class="box-row">
+                            <div class="sprite-box"></div><div class="sprite-box"></div>
+                            <div class="sprite-box"></div><div class="sprite-box"></div>
+                            <div class="sprite-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-bottom">
+                <div class="action-box avatar-box">
+                    <span>Player Avatar</span>
+                    <div class="player-name">Your Name</div>
+                </div>
+                <div class="action-box">Player Objective</div>
+                <div class="action-box">Player Skill</div>
+                <div class="action-box">Player Item</div>
+            </div>
+        </div>
+
+ <div class="right-column">
+    <div class="panel gm-instruction">
+        <strong>GM Narrative</strong>
+        <div id="gm-output">Loading adventure...</div>
+    </div>
+    
+    <div class="panel player-response">
+        <strong>Chat History</strong>
+        <div id="chat-history"></div>
+        <div class="input-area">
+            <input type="text" id="player-input" placeholder="Type your action...">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
